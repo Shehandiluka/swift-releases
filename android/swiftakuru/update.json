@@ -1,11 +1,11 @@
 {
- "version": "1.0.0",
- "build": 3,
+ "version": "1.0.1",
+ "build": 4,
  "apk": "https://raw.githubusercontent.com/Shehandiluka/swift-releases/main/android/swiftakuru/SwiftAkuru.apk",
- "sha256": "9a19e6d5ff0e4aa5d7ac64499932176e254fba0579af71bb6de2350e721fcb81",
+ "sha256": "e4bf9b0d8053c4e693746e46c1ae27ec31d7946e4cafe2975095d984681cb597",
  "notes": [
-  "පළමු Android version එක: Singlish, Wijesekara, English",
-  "වචන 80,000ක dictionary + ඔබෙන් ඉගෙන ගන්නා suggestions",
-  "Themes, Emoji, Clipboard, උත්සව animations"
+  "TikTok වගේ apps වල මා වගේ අකුරු දැන් හරියට එනවා",
+  "Space bar එක ඔබාගෙන අතට දිගේ ඇද්දම cursor එක අකුරෙන් අකුර යනවා",
+  "Dictionary එකේ තියෙන වචනය space එකෙන් එනවා (hiibru → හීබෲ)"
  ]
 }
