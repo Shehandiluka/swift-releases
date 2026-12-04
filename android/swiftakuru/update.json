@@ -1,9 +1,11 @@
 {
- "version": "1.1.1",
- "build": 6,
+ "version": "1.2.0",
+ "build": 13,
  "apk": "https://raw.githubusercontent.com/Shehandiluka/swift-releases/main/android/swiftakuru/SwiftAkuru.apk",
- "sha256": "3738d8be0141c6de8aa979045313eb8e93379225a1869acd2f3dc25de6409ecd",
+ "sha256": "cbc0357d25eb1aaf09f8ca81e264742607bdf27879a818a1bc5649763e9d5a6e",
  "notes": [
-  "Reply translate එක වඩා වේගවත්"
+  "Android 16 සඳහා update",
+  "Translate එකට කලින් අවසරය අහනවා",
+  "Privacy කොටස"
  ]
 }
