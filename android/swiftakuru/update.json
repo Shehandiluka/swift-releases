@@ -1,10 +1,9 @@
 {
- "version": "1.1.0",
- "build": 5,
+ "version": "1.1.1",
+ "build": 6,
  "apk": "https://raw.githubusercontent.com/Shehandiluka/swift-releases/main/android/swiftakuru/SwiftAkuru.apk",
- "sha256": "be1edb4a372862264827eb0e7008ebb8d73623b4e1cb3ecaac8d62f67301e658",
+ "sha256": "3738d8be0141c6de8aa979045313eb8e93379225a1869acd2f3dc25de6409ecd",
  "notes": [
-  "🌐 Translate: copy කරපු message එක සිංහලෙන්, ඔයාගේ reply එක ඒ අයගේ භාෂාවෙන්",
-  "AI key එකක් ඕන නෑ"
+  "Reply translate එක වඩා වේගවත්"
  ]
 }
