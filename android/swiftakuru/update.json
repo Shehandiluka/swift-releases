@@ -1,11 +1,10 @@
 {
- "version": "1.0.1",
- "build": 4,
+ "version": "1.1.0",
+ "build": 5,
  "apk": "https://raw.githubusercontent.com/Shehandiluka/swift-releases/main/android/swiftakuru/SwiftAkuru.apk",
- "sha256": "e4bf9b0d8053c4e693746e46c1ae27ec31d7946e4cafe2975095d984681cb597",
+ "sha256": "be1edb4a372862264827eb0e7008ebb8d73623b4e1cb3ecaac8d62f67301e658",
  "notes": [
-  "TikTok වගේ apps වල මා වගේ අකුරු දැන් හරියට එනවා",
-  "Space bar එක ඔබාගෙන අතට දිගේ ඇද්දම cursor එක අකුරෙන් අකුර යනවා",
-  "Dictionary එකේ තියෙන වචනය space එකෙන් එනවා (hiibru → හීබෲ)"
+  "🌐 Translate: copy කරපු message එක සිංහලෙන්, ඔයාගේ reply එක ඒ අයගේ භාෂාවෙන්",
+  "AI key එකක් ඕන නෑ"
  ]
 }
