@@ -1,11 +1,10 @@
 {
- "version": "1.2.0",
- "build": 13,
+ "version": "1.2.1",
+ "build": 16,
  "apk": "https://raw.githubusercontent.com/Shehandiluka/swift-releases/main/android/swiftakuru/SwiftAkuru.apk",
- "sha256": "cbc0357d25eb1aaf09f8ca81e264742607bdf27879a818a1bc5649763e9d5a6e",
+ "sha256": "07a0ea35ab663a1aae1540ce70b3c8220ffacba844344df40b6f82e243ed42c2",
  "notes": [
-  "Android 16 සඳහා update",
-  "Translate එකට කලින් අවසරය අහනවා",
-  "Privacy කොටස"
+  "Keyboard එක navigation bar එකට යටින් යන එක හැදුවා",
+  "SHEHAN අකුරුවල පාට වෙනස් වෙනවා"
  ]
 }
