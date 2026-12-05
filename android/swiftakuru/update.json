@@ -1,10 +1,10 @@
 {
- "version": "1.2.1",
- "build": 16,
+ "version": "1.2.2",
+ "build": 18,
  "apk": "https://raw.githubusercontent.com/Shehandiluka/swift-releases/main/android/swiftakuru/SwiftAkuru.apk",
- "sha256": "07a0ea35ab663a1aae1540ce70b3c8220ffacba844344df40b6f82e243ed42c2",
+ "sha256": "c5874f271de23483a15ed6bdbc4e2b79529bf228f8ae4409a424ee5f095f9441",
  "notes": [
-  "Keyboard එක navigation bar එකට යටින් යන එක හැදුවා",
-  "SHEHAN අකුරුවල පාට වෙනස් වෙනවා"
+  "Swift Labs නම",
+  "Privacy policy: akuru.swiftlabslk.com/privacy"
  ]
 }
