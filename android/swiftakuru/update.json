@@ -1,10 +1,1 @@
-{
- "version": "1.2.2",
- "build": 18,
- "apk": "https://raw.githubusercontent.com/Shehandiluka/swift-releases/main/android/swiftakuru/SwiftAkuru.apk",
- "sha256": "c5874f271de23483a15ed6bdbc4e2b79529bf228f8ae4409a424ee5f095f9441",
- "notes": [
-  "Swift Labs නම",
-  "Privacy policy: akuru.swiftlabslk.com/privacy"
- ]
-}
+{"version":"1.2.3","build":19,"apk":"https://raw.githubusercontent.com/Shehandiluka/swift-releases/main/android/swiftakuru/SwiftAkuru.apk","sha256":"4478d975e995f0e751b6192c15cf738b62e114eff360274afdee51a36e0ee27e","notes":[]}
